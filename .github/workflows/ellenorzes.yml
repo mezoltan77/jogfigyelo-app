@@ -1,0 +1,29 @@
+name: Jogszabály-ellenőrzés
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+concurrency:
+  group: ellenorzes
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python ellenorzes.py
+      - name: Állapot rögzítése
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "jogfigyelo-bot"
+          git config user.email "actions@github.com"
+          git add allapot.json status.json
+          git diff --cached --quiet || git commit -m "Napi ellenőrzés állapota"
+          git push

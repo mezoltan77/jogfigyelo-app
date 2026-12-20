@@ -27,7 +27,7 @@ button{width:100%;padding:12px;border-radius:8px;border:1px solid #334;backgroun
 <div id="changes"></div>
 <div class="card"><div style="font-weight:700;margin-bottom:6px">Figyelt jogszabályok</div><div id="laws"></div></div>
 <button id="manual">Kézi ellenőrzés indítása a GitHubon</button>
-<p class="ver">Jogszabályfigyelő v1</p>
+<p class="ver">Jogszabályfigyelő v2</p>
 <script>
 const fmt=d=>d.toLocaleString("hu-HU",{year:"numeric",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit"});
 async function load(){
@@ -36,9 +36,11 @@ async function load(){
   const s=await r.json();
   const when=new Date(s.checked_at), now=new Date();
   const today=when.toDateString()===now.toDateString();
+  const hasError=!!(s.errors&&s.errors.length);
   const st=document.getElementById("status");
-  st.textContent=today?"Ma lefutott az ellenőrzés":"Ma még nem futott az ellenőrzés";
-  st.className="status "+(today?"ok":"bad");
+  st.textContent=!today?"Ma még nem futott az ellenőrzés":
+    hasError?"Ma lefutott az ellenőrzés, de hibával":"Ma lefutott az ellenőrzés";
+  st.className="status "+(today&&!hasError?"ok":"bad");
   document.getElementById("detail").innerHTML=
     "Utolsó ellenőrzés: "+fmt(when)+"<br>"+
     s.ok+" / "+s.total+" jogszabály rendben"+

@@ -1,0 +1,175 @@
+{
+ "checked_at": "2026-12-20T11:32:09+01:00",
+ "total": 33,
+ "ok": 33,
+ "errors": [],
+ "changes": [],
+ "history": [],
+ "laws": [
+  {
+   "nev": "246/2014. (IX. 29.) Korm. rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2014-246-20-22",
+   "datum": "2026.12.09."
+  },
+  {
+   "nev": "54/2014. (XII. 5.) BM rendelet az Országos Tűzvédelmi Szabályzatról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A",
+   "datum": "2025.09.23."
+  },
+  {
+   "nev": "1996. évi XXXI. törvény",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1996-31-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "259/2011. (XII. 7.) Korm. rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-259-20-22",
+   "datum": "2026.10.07."
+  },
+  {
+   "nev": "43/2011. (XI. 30.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-43-20-0A",
+   "datum": "2026.11.19."
+  },
+  {
+   "nev": "45/2011. (XII. 7.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-45-20-0A",
+   "datum": "2025.05.30."
+  },
+  {
+   "nev": "50/2011. (XII. 20.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-50-20-0A",
+   "datum": "2026.11.19."
+  },
+  {
+   "nev": "101/2023. (XII. 29.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2023-101-20-0A",
+   "datum": "2026.11.19."
+  },
+  {
+   "nev": "2009. évi XXXVII. törvény",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2009-37-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "272/2024. (IX. 19.) Korm. rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2024-272-20-22",
+   "datum": "2024.10.02."
+  },
+  {
+   "nev": "273/2024. (IX. 19.) Korm. rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2024-273-20-22",
+   "datum": "2024.10.01."
+  },
+  {
+   "nev": "39/2011. (XI. 15.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-39-20-0A",
+   "datum": "2026.11.19."
+  },
+  {
+   "nev": "44/2011. (XII. 5.) BM rendelet",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-44-20-0A",
+   "datum": "2025.05.30."
+  },
+  {
+   "nev": "284/2007. (X. 29.) Korm. rendelet a környezeti zaj és rezgés elleni védelem egyes szabályairól",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2007-284-20-22",
+   "datum": "2026.11.26."
+  },
+  {
+   "nev": "1993. évi XCIII. törvény a munkavédelemről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1993-93-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "39/2021. (VII. 30.) ITM rendelet az ADR belföldi alkalmazásáról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2021-39-20-0A",
+   "datum": "2022.03.26."
+  },
+  {
+   "nev": "1995. évi LIII. törvény a környezet védelmének általános szabályairól",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1995-53-00-00",
+   "datum": "2026.11.14."
+  },
+  {
+   "nev": "274/2023. (VI. 29.) Korm. rendelet a gumiabroncs-hulladékkal kapcsolatos hulladékgazdálkodási tevékenységekről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2023-274-20-22",
+   "datum": "2023.10.01."
+  },
+  {
+   "nev": "225/2015. (VIII. 7.) Korm. rendelet a veszélyes hulladékkal kapcsolatos egyes tevékenységekről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2015-225-20-22",
+   "datum": "2026.11.26."
+  },
+  {
+   "nev": "2000. évi XXV. törvény a kémiai biztonságról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2000-25-00-00",
+   "datum": "2025.06.02."
+  },
+  {
+   "nev": "1/2002. (I. 11.) Korm. rendelet a veszélyes áruk közúti szállításának ellenőrzéséről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2002-1-20-22",
+   "datum": "2026.06.30."
+  },
+  {
+   "nev": "156/2009. (VII. 29.) Korm. rendelet a közúti közlekedéshez kapcsolódó bírságokról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2009-156-20-22",
+   "datum": "2026.07.15."
+  },
+  {
+   "nev": "165/2025. (VI. 24.) Korm. rendelet az ADR „A” és „B” Mellékletének kihirdetéséről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2025-165-20-22",
+   "datum": "2025.06.26."
+  },
+  {
+   "nev": "2015. évi LXXXIX. törvény az ADR „A” és „B” Mellékletének kihirdetéséről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2015-89-00-00",
+   "datum": "2018.01.01."
+  },
+  {
+   "nev": "2012. évi CLXXXV. törvény a hulladékról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2012-185-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "25/2014. (IV. 30.) NFM rendelet a veszélyes áru szállítási biztonsági tanácsadóról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2014-25-20-0A",
+   "datum": "2014.03.29."
+  },
+  {
+   "nev": "2016. évi CL. törvény az általános közigazgatási rendtartásról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2016-150-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "47/2011. (XII. 15.) BM rendelet a tűzvédelmi szakértői tevékenységről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-47-20-0A",
+   "datum": "2026.04.01."
+  },
+  {
+   "nev": "2011. évi CXXVIII. törvény a katasztrófavédelemről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-128-00-00",
+   "datum": "2026.10.01."
+  },
+  {
+   "nev": "9/2015. (III. 25.) BM rendelet a katasztrófavédelmi szakmai képesítési követelményekről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2015-9-20-0A",
+   "datum": "2026.11.19."
+  },
+  {
+   "nev": "27/2005. (XII. 6.) KvVM rendelet a használt és szennyvizek kibocsátásának ellenőrzéséről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2005-27-20-0A",
+   "datum": "2005.06.30."
+  },
+  {
+   "nev": "280/2024. (IX. 30.) Korm. rendelet a településrendezési és építési követelmények alapszabályzatáról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2024-280-20-22",
+   "datum": "2026.02.27."
+  },
+  {
+   "nev": "23/2011. (III. 8.) Korm. rendelet a zenés, táncos rendezvények működésének biztonságáról",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2011-23-20-22",
+   "datum": "2026.01.01."
+  }
+ ]
+}

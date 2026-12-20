@@ -1,0 +1,64 @@
+<!doctype html><html lang="hu"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Jogszabályfigyelő</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#0b1020">
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,sans-serif;margin:16px;background:#0b1020;color:#e8ecf5;max-width:760px}
+h1{font-size:24px;text-align:center}
+.card{background:#243155;border:1px solid #334;border-radius:12px;padding:16px;margin-bottom:12px}
+.status{font-size:19px;font-weight:700;text-align:center;padding:14px;border-radius:10px}
+.ok{color:#22c55e}.bad{color:#fb923c}.muted{color:#9aa7c2}
+.detail{text-align:center;margin-top:8px;line-height:1.6}
+.change{border:2px solid #fb923c;border-radius:10px;padding:12px;margin-bottom:10px;line-height:1.6}
+.row{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #334}
+.row a{color:#e8ecf5;text-decoration:none}
+.row span:last-child{white-space:nowrap;color:#9aa7c2}
+button{width:100%;padding:12px;border-radius:8px;border:1px solid #334;background:#243155;color:#e8ecf5;font-size:15px;cursor:pointer}
+.ver{text-align:center;color:#9aa7c2;font-size:12px;margin-top:14px}
+</style></head><body>
+<h1>Jogszabályfigyelő</h1>
+<div class="card">
+<div class="status" id="status">Betöltés…</div>
+<div class="detail muted" id="detail"></div>
+</div>
+<div id="changes"></div>
+<div class="card"><div style="font-weight:700;margin-bottom:6px">Figyelt jogszabályok</div><div id="laws"></div></div>
+<button id="manual">Kézi ellenőrzés indítása a GitHubon</button>
+<p class="ver">Jogszabályfigyelő v1</p>
+<script>
+const fmt=d=>d.toLocaleString("hu-HU",{year:"numeric",month:"long",day:"numeric",hour:"2-digit",minute:"2-digit"});
+async function load(){
+ try{
+  const r=await fetch("status.json?t="+Date.now(),{cache:"no-store"});
+  const s=await r.json();
+  const when=new Date(s.checked_at), now=new Date();
+  const today=when.toDateString()===now.toDateString();
+  const st=document.getElementById("status");
+  st.textContent=today?"Ma lefutott az ellenőrzés":"Ma még nem futott az ellenőrzés";
+  st.className="status "+(today?"ok":"bad");
+  document.getElementById("detail").innerHTML=
+    "Utolsó ellenőrzés: "+fmt(when)+"<br>"+
+    s.ok+" / "+s.total+" jogszabály rendben"+
+    (s.errors&&s.errors.length?"<br><span class='bad'>Hiba: "+s.errors.length+" jogszabálynál</span>":"")+
+    (s.changes&&s.changes.length?"":"<br>Nincs változás az utolsó ellenőrzéskor.");
+  const ch=[...(s.changes||[]),...(s.history||[]).slice(-5).reverse()];
+  document.getElementById("changes").innerHTML=ch.length?
+    '<div class="card"><div style="font-weight:700;margin-bottom:8px">Változások</div>'+
+    ch.map(c=>'<div class="change"><b>'+c.nev+'</b><br>Hatálybalépés: '+c.regi+' → <b>'+c.uj+'</b>'+
+      (c.eszlelve?'<br><span class="muted">Észlelve: '+fmt(new Date(c.eszlelve))+'</span>':'')+'</div>').join("")+"</div>":"";
+  document.getElementById("laws").innerHTML=(s.laws||[]).map(l=>
+    '<div class="row"><a href="'+l.url+'" target="_blank" rel="noopener">'+l.nev+'</a><span>'+(l.datum||"–")+'</span></div>').join("");
+ }catch(e){
+  const st=document.getElementById("status");
+  st.textContent="Az állapot nem olvasható";st.className="status bad";
+  document.getElementById("detail").textContent="Ellenőrizd az internetkapcsolatot, majd nyisd meg újra.";
+ }
+}
+document.getElementById("manual").onclick=()=>{
+ location.href="https://github.com/mezoltan77/jogfigyelo-app/actions/workflows/ellenorzes.yml";};
+load();
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js");
+</script></body></html>

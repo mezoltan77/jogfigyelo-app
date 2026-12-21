@@ -1,6 +1,6 @@
 {
  "https://njt.jog.gov.hu/jogszabaly/2014-246-20-22": {
-  "nev": "246/2014. (IX. 29.) Korm. rendelet",
+  "nev": "246/2014. (IX. 29.) Korm. rendelet az egyes hulladékgazdálkodási létesítmények kialakításának és üzemeltetésének szabályairól",
   "datum": "2026.12.09."
  },
  "https://njt.jog.gov.hu/jogszabaly/2014-54-20-0A": {
@@ -8,47 +8,47 @@
   "datum": "2025.09.23."
  },
  "https://njt.jog.gov.hu/jogszabaly/1996-31-00-00": {
-  "nev": "1996. évi XXXI. törvény",
+  "nev": "1996. évi XXXI. törvény a tűz elleni védekezésről, a műszaki mentésről és a tűzoltóságról",
   "datum": "2026.10.01."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-259-20-22": {
-  "nev": "259/2011. (XII. 7.) Korm. rendelet",
+  "nev": "259/2011. (XII. 7.) Korm. rendelet a tűzvédelmi hatósági feladatokat ellátó szervezetekről, a tűzvédelmi bírságról és a tűzvédelemmel foglalkozók kötelező élet- és balesetbiztosításáról",
   "datum": "2026.10.07."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-43-20-0A": {
-  "nev": "43/2011. (XI. 30.) BM rendelet",
+  "nev": "43/2011. (XI. 30.) BM rendelet a katasztrófavédelmi kirendeltségek illetékességi területéről",
   "datum": "2026.11.19."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-45-20-0A": {
-  "nev": "45/2011. (XII. 7.) BM rendelet",
+  "nev": "45/2011. (XII. 7.) BM rendelet a tűzvédelmi szakvizsgára kötelezett foglalkozási ágakról, munkakörökről, a tűzvédelmi szakvizsgával összefüggő oktatásszervezésről és a tűzvédelmi szakvizsga részletes szabályairól",
   "datum": "2025.05.30."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-50-20-0A": {
-  "nev": "50/2011. (XII. 20.) BM rendelet",
+  "nev": "50/2011. (XII. 20.) BM rendelet a bejelentésköteles tűzvédelmi szolgáltatási tevékenységek megkezdésének és folytatásának részletes szabályairól",
   "datum": "2026.11.19."
  },
  "https://njt.jog.gov.hu/jogszabaly/2023-101-20-0A": {
-  "nev": "101/2023. (XII. 29.) BM rendelet",
+  "nev": "101/2023. (XII. 29.) BM rendelet a tűzvédelmi szabályzatról, a tűzvédelmi házirendről, valamint a tűzvédelmi oktatásról",
   "datum": "2026.11.19."
  },
  "https://njt.jog.gov.hu/jogszabaly/2009-37-00-00": {
-  "nev": "2009. évi XXXVII. törvény",
+  "nev": "2009. évi XXXVII. törvény az erdőről, az erdő védelméről és az erdőgazdálkodásról",
   "datum": "2026.10.01."
  },
  "https://njt.jog.gov.hu/jogszabaly/2024-272-20-22": {
-  "nev": "272/2024. (IX. 19.) Korm. rendelet",
+  "nev": "272/2024. (IX. 19.) Korm. rendelet az önkormányzati tűzoltóságokra, valamint a hivatásos tűzoltóság, az önkormányzati tűzoltóság és az önkéntes tűzoltó egyesület fenntartásához való hozzájárulásra vonatkozó szabályokról",
   "datum": "2024.10.02."
  },
  "https://njt.jog.gov.hu/jogszabaly/2024-273-20-22": {
-  "nev": "273/2024. (IX. 19.) Korm. rendelet",
+  "nev": "273/2024. (IX. 19.) Korm. rendelet a létesítményi tűzoltóságokra vonatkozó részletes szabályokról",
   "datum": "2024.10.01."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-39-20-0A": {
-  "nev": "39/2011. (XI. 15.) BM rendelet",
+  "nev": "39/2011. (XI. 15.) BM rendelet a tűzoltóság tűzoltási és műszaki mentési tevékenységének általános szabályairól",
   "datum": "2026.11.19."
  },
  "https://njt.jog.gov.hu/jogszabaly/2011-44-20-0A": {
-  "nev": "44/2011. (XII. 5.) BM rendelet",
+  "nev": "44/2011. (XII. 5.) BM rendelet a tűzesetek vizsgálatára vonatkozó szabályokról",
   "datum": "2025.05.30."
  },
  "https://njt.jog.gov.hu/jogszabaly/2007-284-20-22": {
@@ -130,5 +130,153 @@
  "https://njt.jog.gov.hu/jogszabaly/2011-23-20-22": {
   "nev": "23/2011. (III. 8.) Korm. rendelet a zenés, táncos rendezvények működésének biztonságáról",
   "datum": "2026.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2014-25-20-2W": {
+  "nev": "25/2014. (IV. 30.) NFM rendelet a veszélyes áru szállítási biztonsági tanácsadóról",
+  "datum": "2020.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2021-39-20-7Q": {
+  "nev": "39/2021. (VII. 30.) ITM rendelet az ADR belföldi alkalmazásáról",
+  "datum": "2026.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2017-1-00-00": {
+  "nev": "2017. évi I. törvény a közigazgatási perrendtartásról",
+  "datum": "2026.10.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1996-53-00-00": {
+  "nev": "1996. évi LIII. törvény a természet védelméről",
+  "datum": "2026.10.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2003-89-00-00": {
+  "nev": "2003. évi LXXXIX. törvény a környezetterhelési díjról",
+  "datum": "2026.10.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2011-85-00-00": {
+  "nev": "2011. évi LXXXV. törvény a környezetvédelmi termékdíjról",
+  "datum": "2026.09.27."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2004-219-20-22": {
+  "nev": "219/2004. (VII. 21.) Korm. rendelet a felszín alatti vizek védelméről",
+  "datum": "2026.10.28."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2005-27-20-0N": {
+  "nev": "27/2005. (XII. 6.) KvVM rendelet a használt és szennyvizek kibocsátásának ellenőrzéséről",
+  "datum": "2018.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2008-27-20-0N": {
+  "nev": "27/2008. (XII. 3.) KvVM-EüM együttes rendelet a környezeti zaj- és rezgésterhelési határértékek megállapításáról",
+  "datum": "2024.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2010-306-20-22": {
+  "nev": "306/2010. (XII. 23.) Korm. rendelet a levegő védelméről",
+  "datum": "2026.12.10."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2021-349-20-22": {
+  "nev": "349/2021. (VI. 22.) Korm. rendelet az egyes műanyagtermékek környezetre gyakorolt hatásának csökkentéséről",
+  "datum": "2026.08.12."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2010-43-20-82": {
+  "nev": "43/2010. (IV. 23.) FVM rendelet a növényvédelmi tevékenységről",
+  "datum": "2026.12.06."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2017-53-20-11": {
+  "nev": "53/2017. (X. 18.) FM rendelet a 140 kWth és annál nagyobb, de 50 MWth-nál kisebb teljes névleges bemenő hőteljesítményű tüzelőberendezések működési feltételeiről és légszennyező anyagainak kibocsátási határértékeiről",
+  "datum": "2025.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2007-93-20-0N": {
+  "nev": "93/2007. (XII. 18.) KvVM rendelet a zajkibocsátási határértékek megállapításának, valamint a zaj- és rezgéskibocsátás ellenőrzésének módjáról",
+  "datum": "2025.11.29."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2016-10-20-2X": {
+  "nev": "10/2016. (IV. 5.) NGM rendelet a munkaeszközök és használatuk biztonsági és egészségügyi követelményeinek minimális szintjéről",
+  "datum": "2023.12.31."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2004-143-20-0L": {
+  "nev": "143/2004. (XII. 22.) GKM rendelet a Hegesztési Biztonsági Szabályzatról",
+  "datum": "2021.09.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1998-2-20-39": {
+  "nev": "2/1998. (I. 16.) MüM rendelet a munkahelyen alkalmazandó biztonsági és egészségvédelmi jelzésekről",
+  "datum": "2015.10.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2012-100-00-00": {
+  "nev": "2012. évi C. törvény a Büntető Törvénykönyvről",
+  "datum": "2026.11.20."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2012-1-00-00": {
+  "nev": "2012. évi I. törvény a munka törvénykönyvéről",
+  "datum": "2026.11.14."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2017-125-00-00": {
+  "nev": "2017. évi CXXV. törvény a közigazgatási szabályszegések szankcióiról",
+  "datum": "2022.11.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2005-22-20-0B": {
+  "nev": "22/2005. (VI. 24.) EüM rendelet a munkavállalókat érő rezgésexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
+  "datum": "2023.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B": {
+  "nev": "25/1998. (XII. 27.) EüM rendelet a kézi anyagmozgatás minimális egészségügyi és biztonsági követelményeiről",
+  "datum": "2023.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1995-27-20-3D": {
+  "nev": "27/1995. (VII. 25.) NM rendelet a foglalkozás-egészségügyi szolgálatról",
+  "datum": "2023.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2002-3-20-85": {
+  "nev": "3/2002. (II. 8.) SzCsM–EüM együttes rendelet a munkahelyek munkavédelmi követelményeinek minimális szintjéről",
+  "datum": "2023.12.31."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2003-3-20-SY": {
+  "nev": "3/2003. (III. 11.) FMM–ESzCsM együttes rendelet a robbanóképes légkörök által veszélyeztetett munkavállalók minimális egészségi és biztonsági követelményeiről",
+  "datum": "2008.05.16."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1998-33-20-3D": {
+  "nev": "33/1998. (VI. 24.) NM rendelet a munkaköri, szakmai, illetve személyi higiénés alkalmasság orvosi vizsgálatáról és véleményezéséről",
+  "datum": "2026.07.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2002-4-20-85": {
+  "nev": "4/2002. (II. 20.) SzCsM–EüM együttes rendelet az építési munkahelyek és a kivitelezési folyamatok minimális munkavédelmi követelményeiről",
+  "datum": "2026.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2017-40-20-2X": {
+  "nev": "40/2017. (XII. 4.) NGM rendelet az összekötő és felhasználói berendezésekről, valamint a potenciálisan robbanásveszélyes közegben működő villamos berendezésekről",
+  "datum": "2026.03.22."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2016-44-20-2X": {
+  "nev": "44/2016. (XI. 28.) NGM rendelet a nyomástartó berendezések, készülékek és töltőlétesítmények hatósági felügyeletéről",
+  "datum": "2021.07.16."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1999-47-20-83": {
+  "nev": "47/1999. (VIII. 4.) GM rendelet Emelőgép Biztonsági Szabályzat kiadásáról",
+  "datum": "2023.12.31."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1993-5-20-39": {
+  "nev": "5/1993. (XII. 26.) MüM rendelet a munkavédelemről szóló 1993. évi XCIII. törvény egyes rendelkezéseinek végrehajtásáról",
+  "datum": "2026.12.16."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2020-5-20-7Q": {
+  "nev": "5/2020. (II. 6.) ITM rendelet a kémiai kóroki tényezők hatásának kitett munkavállalók egészségének és biztonságának védelméről",
+  "datum": "2026.07.12."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1999-50-20-0B": {
+  "nev": "50/1999. (XI. 3.) EüM rendelet a képernyős előtti munkavégzés minimális egészségi és biztonsági követelményeiről",
+  "datum": "2023.12.31."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1999-61-20-0B": {
+  "nev": "61/1999. (XII. 1.) EüM rendelet a biológiai tényezők hatásának kitett munkavállalók egészségének védelméről",
+  "datum": "2023.12.31."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/1999-65-20-0B": {
+  "nev": "65/1999. (XII. 22.) EüM rendelet a munkavállalók munkahelyen történő egyéni védőeszköz használatának minimális biztonsági és egészségvédelmi követelményeiről",
+  "datum": "2026.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2005-66-20-0B": {
+  "nev": "66/2005. (XII. 22.) EüM rendelet a munkavállalókat érő zajexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
+  "datum": "2023.01.01."
+ },
+ "https://njt.jog.gov.hu/jogszabaly/2011-219-20-22": {
+  "nev": "219/2011. (X. 20.) Korm. rendelet a veszélyes anyagokkal kapcsolatos súlyos balesetek elleni védekezésről",
+  "datum": "2026.10.07."
  }
 }

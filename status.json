@@ -1,9 +1,59 @@
 {
- "checked_at": "2026-12-22T04:59:14+01:00",
+ "checked_at": "2026-12-23T04:26:27+01:00",
  "total": 67,
  "ok": 67,
  "errors": [],
- "changes": [],
+ "changes": [
+  {
+   "nev": "22/2005. (VI. 24.) EüM rendelet a munkavállalókat érő rezgésexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2005-22-20-0B",
+   "regi": "2023.01.01.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "25/1998. (XII. 27.) EüM rendelet a kézi anyagmozgatás minimális egészségügyi és biztonsági követelményeiről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
+   "regi": "2023.01.01.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "3/2002. (II. 8.) SzCsM–EüM együttes rendelet a munkahelyek munkavédelmi követelményeinek minimális szintjéről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2002-3-20-85",
+   "regi": "2023.12.31.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "50/1999. (XI. 3.) EüM rendelet a képernyős előtti munkavégzés minimális egészségi és biztonsági követelményeiről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1999-50-20-0B",
+   "regi": "2023.12.31.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "61/1999. (XII. 1.) EüM rendelet a biológiai tényezők hatásának kitett munkavállalók egészségének védelméről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1999-61-20-0B",
+   "regi": "2023.12.31.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "65/1999. (XII. 22.) EüM rendelet a munkavállalók munkahelyen történő egyéni védőeszköz használatának minimális biztonsági és egészségvédelmi követelményeiről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/1999-65-20-0B",
+   "regi": "2026.01.01.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  },
+  {
+   "nev": "66/2005. (XII. 22.) EüM rendelet a munkavállalókat érő zajexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
+   "url": "https://njt.jog.gov.hu/jogszabaly/2005-66-20-0B",
+   "regi": "2023.01.01.",
+   "uj": "2026.12.22.",
+   "eszlelve": "2026-12-23T04:26:27+01:00"
+  }
+ ],
  "history": [],
  "laws": [
   {
@@ -184,12 +234,12 @@
   {
    "nev": "22/2005. (VI. 24.) EüM rendelet a munkavállalókat érő rezgésexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
    "url": "https://njt.jog.gov.hu/jogszabaly/2005-22-20-0B",
-   "datum": "2023.01.01."
+   "datum": "2026.12.22."
   },
   {
    "nev": "25/1998. (XII. 27.) EüM rendelet a kézi anyagmozgatás minimális egészségügyi és biztonsági követelményeiről",
    "url": "https://njt.jog.gov.hu/jogszabaly/1998-25-20-0B",
-   "datum": "2023.01.01."
+   "datum": "2026.12.22."
   },
   {
    "nev": "27/1995. (VII. 25.) NM rendelet a foglalkozás-egészségügyi szolgálatról",
@@ -199,7 +249,7 @@
   {
    "nev": "3/2002. (II. 8.) SzCsM–EüM együttes rendelet a munkahelyek munkavédelmi követelményeinek minimális szintjéről",
    "url": "https://njt.jog.gov.hu/jogszabaly/2002-3-20-85",
-   "datum": "2023.12.31."
+   "datum": "2026.12.22."
   },
   {
    "nev": "3/2003. (III. 11.) FMM–ESzCsM együttes rendelet a robbanóképes légkörök által veszélyeztetett munkavállalók minimális egészségi és biztonsági követelményeiről",
@@ -244,22 +294,22 @@
   {
    "nev": "50/1999. (XI. 3.) EüM rendelet a képernyős előtti munkavégzés minimális egészségi és biztonsági követelményeiről",
    "url": "https://njt.jog.gov.hu/jogszabaly/1999-50-20-0B",
-   "datum": "2023.12.31."
+   "datum": "2026.12.22."
   },
   {
    "nev": "61/1999. (XII. 1.) EüM rendelet a biológiai tényezők hatásának kitett munkavállalók egészségének védelméről",
    "url": "https://njt.jog.gov.hu/jogszabaly/1999-61-20-0B",
-   "datum": "2023.12.31."
+   "datum": "2026.12.22."
   },
   {
    "nev": "65/1999. (XII. 22.) EüM rendelet a munkavállalók munkahelyen történő egyéni védőeszköz használatának minimális biztonsági és egészségvédelmi követelményeiről",
    "url": "https://njt.jog.gov.hu/jogszabaly/1999-65-20-0B",
-   "datum": "2026.01.01."
+   "datum": "2026.12.22."
   },
   {
    "nev": "66/2005. (XII. 22.) EüM rendelet a munkavállalókat érő zajexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
    "url": "https://njt.jog.gov.hu/jogszabaly/2005-66-20-0B",
-   "datum": "2023.01.01."
+   "datum": "2026.12.22."
   },
   {
    "nev": "101/2023. (XII. 29.) BM rendelet a tűzvédelmi szabályzatról, a tűzvédelmi házirendről, valamint a tűzvédelmi oktatásról",

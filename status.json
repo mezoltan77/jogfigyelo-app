@@ -1,9 +1,10 @@
 {
- "checked_at": "2026-12-23T04:26:27+01:00",
+ "checked_at": "2026-12-24T04:30:23+01:00",
  "total": 67,
  "ok": 67,
  "errors": [],
- "changes": [
+ "changes": [],
+ "history": [
   {
    "nev": "22/2005. (VI. 24.) EüM rendelet a munkavállalókat érő rezgésexpozícióra vonatkozó minimális egészségi és biztonsági követelményekről",
    "url": "https://njt.jog.gov.hu/jogszabaly/2005-22-20-0B",
@@ -54,7 +55,6 @@
    "eszlelve": "2026-12-23T04:26:27+01:00"
   }
  ],
- "history": [],
  "laws": [
   {
    "nev": "1/2002. (I. 11.) Korm. rendelet a veszélyes áruk közúti szállításának ellenőrzéséről",
